@@ -1,7 +1,5 @@
 # CoMPAS Technology Survey
 
-## \&lt;\&lt;this pages needs to move to [https://github.com/com-pas/compas-architecture](https://github.com/com-pas/compas-architecture)\&gt;\&gt;
-
 ## Kitchen Sink style Technology Lists
 
 These lists are compiled directly from the Slides for CoMPAS Breakout Session 2 and the corresponding &quot;Technology Survey&quot; Google Doc document.
